@@ -3,9 +3,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>CSS Grid Layout</title>
+
+    <style>
+        * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: monospace, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+
+.header {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  text-align: center;
+  padding: 18px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+
+.toolbar {
+  display: flex;
+  gap: 15px;
+}
+
+.pill {
+  flex: 1;
+  text-align: center;
+  padding: 12px;
+  color: #ffffff;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.pill-overview { background-color: #7c52f6; }
+.pill-reports { background-color: #6a1bda; }
+.pill-settings { background-color: #9d62f8; }
+
+
+.tile-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 120px 120px;
+  gap: 15px;
+}
+
+.tile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 8px;
+}
+
+.tile-1 { background-color: #e54d42; }
+.tile-2 { background-color: #27ae60; }
+.tile-3 { background-color: #e6c200; }
+.tile-4 { background-color: #3b82f6; }
+
+
+.footer {
+  background-color: #6d6966;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+    </style>
+
 </head>
 <body>
-    
+<body>
+
+  
+  <header class="header">
+    Dashboard
+  </header>
+
+  
+  <div class="toolbar">
+    <div class="pill pill-overview">Overview</div>
+    <div class="pill pill-reports">Reports</div>
+    <div class="pill pill-settings">Settings</div>
+  </div>
+
+  
+  <div class="tile-grid">
+    <div class="tile tile-1">Tile 1</div>
+    <div class="tile tile-2">Tile 2</div>
+    <div class="tile tile-3">Tile 3</div>
+    <div class="tile tile-4">Tile 4</div>
+  </div>
+
+  
+  <footer class="footer">
+    © HICT 22013
+  </footer>
+
+</body>
+</html>
+
 </body>
 </html>
